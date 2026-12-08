@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TileBot</string>
+    <string name="acc_description">Lets TileBot tap tiles in Tile Mahjong for you. It only taps while Tile Mahjong is open, and it doesn\'t read text or other apps\' content.</string>
+</resources>
